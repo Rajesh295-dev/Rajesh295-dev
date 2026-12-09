@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" aria-labelledby="title desc">
+ <title id="title">Explore my work</title>
+ <desc id="desc">Engineering: software architecture and AI systems. Projects: independent development and research. Connect: LinkedIn and professional networking. Navigation links are below the graphic.</desc>
+ <defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#201630"/><stop offset="0.55" stop-color="#141c37"/><stop offset="1" stop-color="#122c44"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#ae79ed"/><stop offset="1" stop-color="#5eb8eb"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.7" fill="#c2b6ef" opacity="0.13"/></pattern>
+ </defs>
+ <rect x="1" y="1" width="958" height="256" rx="14" fill="url(#bg)" stroke="#50638e" stroke-width="1.5"/>
+ <rect x="2" y="2" width="956" height="254" rx="13" fill="url(#dots)"/>
+ <g font-family="Arial, Helvetica, sans-serif">
+  <rect x="27" y="23" width="5" height="57" rx="2.5" fill="url(#line)"/>
+  <text x="45" y="35" font-size="11" font-weight="bold" letter-spacing="3" fill="#bba5f0">ENGINEERING PROFILE</text>
+  <text x="44" y="65" font-size="30" font-weight="bold" fill="#f4f6ff">Explore my work</text>
+  <text x="45" y="88" font-size="14" fill="#bec9e1">Software engineering, intelligent systems, and independent development.</text>
+  <path d="M718 32h20l8-8h157" stroke="#798bba" stroke-width="1.2" fill="none" opacity=".65"/>
+  <text x="915" y="65" text-anchor="end" font-family="monospace" font-size="12" fill="#b4c8ec">01 / NAVIGATION</text>
+  <g transform="translate(27 111)">
+   <rect width="292" height="105" rx="10" fill="#11182c" stroke="#936cce"/>
+   <rect x="14" y="16" width="37" height="37" rx="8" fill="#332447"/>
+   <g stroke="#cfb2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(23 25)"><rect width="19" height="7" rx="2"/><rect y="10" width="19" height="7" rx="2"/><path d="M4 3.5h.1 M4 13.5h.1"/></g>
+   <text x="63" y="27" font-size="10" letter-spacing="1.7" fill="#c5a9f3" font-weight="bold">01 / DISCIPLINES</text>
+   <text x="63" y="48" font-size="20" fill="#f5f5ff" font-weight="bold">Engineering</text>
+   <text x="15" y="76" font-size="13" fill="#c0cae1">Architecture · AI systems · Security</text>
+   <path d="M268 82h9m-4-4 4 4-4 4" fill="none" stroke="#c5a9f3" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(334 111)">
+   <rect width="292" height="105" rx="10" fill="#11182c" stroke="#7e91df"/>
+   <rect x="14" y="16" width="37" height="37" rx="8" fill="#293451"/>
+   <g stroke="#aebfff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(23 25)"><path d="M0 4h7l2 3h10v12H0z"/><path d="M0 7V4"/></g>
+   <text x="63" y="27" font-size="10" letter-spacing="1.7" fill="#aebfff" font-weight="bold">02 / DEVELOPMENT</text>
+   <text x="63" y="48" font-size="20" fill="#f5f5ff" font-weight="bold">Projects</text>
+   <text x="15" y="76" font-size="13" fill="#c0cae1">Independent projects &amp; research</text>
+   <path d="M268 82h9m-4-4 4 4-4 4" fill="none" stroke="#aebfff" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(641 111)">
+   <rect width="292" height="105" rx="10" fill="#11182c" stroke="#56a9d5"/>
+   <rect x="14" y="16" width="37" height="37" rx="8" fill="#213c52"/>
+   <g stroke="#9edbfa" stroke-width="1.8" stroke-linecap="round" fill="none" transform="translate(23 25)"><circle cx="9.5" cy="5" r="4"/><path d="M1 19v-2a8.5 8.5 0 0 1 17 0v2"/></g>
+   <text x="63" y="27" font-size="10" letter-spacing="1.7" fill="#9edbfa" font-weight="bold">03 / NETWORK</text>
+   <text x="63" y="48" font-size="20" fill="#f5f5ff" font-weight="bold">Connect</text>
+   <text x="15" y="76" font-size="13" fill="#c0cae1">LinkedIn · Professional network</text>
+   <path d="M268 82h9m-4-4 4 4-4 4" fill="none" stroke="#9edbfa" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <path d="M27 237h385l12-7h112l12 7h385" stroke="url(#line)" stroke-width="1.4" opacity=".6" fill="none"/>
+  <circle cx="468" cy="237" r="2.6" fill="#c1a2f2"/><circle cx="480" cy="237" r="2.6" fill="#9aaff9"/><circle cx="492" cy="237" r="2.6" fill="#79c8f0"/>
+ </g>
+</svg>

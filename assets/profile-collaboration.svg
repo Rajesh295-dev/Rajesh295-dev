@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="340" viewBox="0 0 320 340" role="img" aria-labelledby="title desc">
+  <title id="title">Build together</title><desc id="desc">An abstract connected network of purple and blue nodes representing engineering collaboration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17132d"/><stop offset="1" stop-color="#0b1d35"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#ad83ed"/><stop offset="1" stop-color="#55bfe9"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#8372e8" stop-opacity=".34"/><stop offset="1" stop-color="#8372e8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#9fbbff" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="319" height="339" rx="15" fill="url(#bg)" stroke="#454d78"/>
+  <rect x="1" y="1" width="318" height="338" rx="14" fill="url(#grid)"/>
+  <text x="160" y="36" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="2.5" fill="#bca8f4">CONNECT / COLLABORATE</text>
+  <circle cx="160" cy="143" r="95" fill="url(#halo)"/>
+  <g fill="none" stroke="#8e8fdb" stroke-opacity=".35"><circle cx="160" cy="143" r="68" stroke-dasharray="3 7"/><circle cx="160" cy="143" r="49"/><ellipse cx="160" cy="143" rx="86" ry="27" transform="rotate(-30 160 143)"/><ellipse cx="160" cy="143" rx="86" ry="27" transform="rotate(30 160 143)"/></g>
+  <g stroke="url(#line)" stroke-width="1.8" opacity=".85"><path d="M160 143L104 111M160 143L215 111M160 143L160 208M160 143L93 180M160 143L227 180"/></g>
+  <g fill="#b99af9"><circle cx="104" cy="111" r="6"/><circle cx="93" cy="180" r="4"/></g><g fill="#6bd8f5"><circle cx="215" cy="111" r="6"/><circle cx="227" cy="180" r="4"/></g><circle cx="160" cy="208" r="5" fill="#8c9bf5"/>
+  <circle cx="160" cy="143" r="20" fill="#8f7beb" fill-opacity=".2" stroke="#bba8ff"/><circle cx="160" cy="143" r="10" fill="#e5ddff"/><circle cx="160" cy="143" r="4" fill="#ffffff"/>
+  <text x="160" y="252" fill="#f1f4ff" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700">Build together.</text>
+  <text x="160" y="275" fill="#b7c4dc" text-anchor="middle" font-family="Arial, sans-serif" font-size="12">Software · AI · Engineering</text>
+  <path d="M28 312H126L136 302H184L194 312H292" fill="none" stroke="#52648b" stroke-width="1.5"/><path d="M28 312H76M244 312H292" stroke="url(#line)" stroke-width="2.5"/><circle cx="150" cy="315" r="3" fill="#b99af9"/><circle cx="160" cy="315" r="3" fill="#898ff0"/><circle cx="170" cy="315" r="3" fill="#6bd8f5"/>
+</svg>
