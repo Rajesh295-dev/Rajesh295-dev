@@ -6,7 +6,7 @@ Building reliable software and intelligent systems.
 
 I'm a software engineer with nearly six years of experience developing enterprise applications, backend services, and full-stack solutions. My current work explores local AI, secure agent execution, and developer automation, with an emphasis on reliability, maintainability, and performance.
 
- [LinkedIn](https://www.linkedin.com/in/rajesh-gautam-dev/)
+[Portfolio](https://rajeshgautam.io) · [LinkedIn](https://www.linkedin.com/in/rajesh-gautam-dev/)
 
 ## Engineering Focus
 
