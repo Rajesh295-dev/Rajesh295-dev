@@ -131,22 +131,33 @@
 
 ## 🎓 Education
 
-<table width="100%">
+<table>
 <tr>
-<td width="50%" valign="top">
-<strong>Harrisburg University</strong>
+<td align="center" valign="top" width="420">
 <br/>
-M.S. Information Systems Engineering and Management
+🎓
+<h3>Harrisburg University</h3>
+<strong>Master of Science</strong>
+<br/>
+Information Systems Engineering and Management
 <br/>
 <sub>AI for Business · In progress</sub>
+<br/><br/>
 </td>
-<td width="50%" valign="top">
-<strong>Wilmington University</strong>
+<td align="center" valign="top" width="420">
 <br/>
-B.S. Computer Science
+🎓
+<h3>Wilmington University</h3>
+<strong>Bachelor of Science</strong>
+<br/>
+Computer Science
+<br/>
+<sub>Completed</sub>
+<br/><br/>
 </td>
 </tr>
 </table>
+
 
 ## 🔭 Current Interests
 
