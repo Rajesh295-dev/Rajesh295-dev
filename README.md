@@ -62,7 +62,9 @@
     alt="Annual GitHub contribution history" />
 </p>
 
-## Collaboration & Connect
+
+
+<!-- ## Collaboration & Connect
 
 <table width="100%">
 <tr>
@@ -100,32 +102,9 @@
 </td>
 </tr>
 </table>
-<!-- 
----
+<!--  -->
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>🎓 Education</h3>
-<strong>Harrisburg University</strong>
-<p>M.S. Information Systems Engineering and Management — AI for Business (in progress)</p>
-<strong>Wilmington University</strong>
-<p>B.S. Computer Science</p>
-</td>
-<td width="5%">&nbsp;&nbsp;&nbsp;&nbsp;</td>
-<td width="45%" valign="top">
-<h3>🔭 Current Interests</h3>
-<ul>
-<li>Software architecture</li>
-<li>AI infrastructure</li>
-<li>Privacy-first applications</li>
-<li>Secure automation</li>
-<li>Developer productivity</li>
-<li>Local LLMs &amp; MCP</li>
-</ul>
-</td>
-</tr>
-</table> -->
+
 
 ---
 
@@ -173,6 +152,23 @@ Computer Science
 
 ---
 
+## Collaboration & Connect
+
+<p align="center">
+  <picture>
+    <source
+      media="(min-width: 1024px)"
+      srcset="./assets/collaboration-desktop.svg" />
+    <img
+      src="./assets/collaboration-mobile.svg"
+      width="100%"
+      alt="Collaboration and professional connections" />
+  </picture>
+</p>
+
+
+
+---
 
 
 
@@ -184,10 +180,16 @@ Computer Science
   <sub>Software Engineering · Artificial Intelligence · Continuous Learning</sub>
 </p>
 
+
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/rajesh-gautam-dev/">LinkedIn</a>
-  ·
-  <a href="https://github.com/Rajesh295-dev">GitHub</a>
+  <a href="https://www.linkedin.com/in/rajesh-gautam-dev/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Rajesh295-dev">
+    <img src="https://img.shields.io/badge/GitHub-Follow-30363D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 
